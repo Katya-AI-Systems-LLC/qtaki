@@ -191,7 +191,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     <message>
         <source>This version of qTox is being maintained by the TokTok team following the archiving of the original qTox project.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Cette version de qTox est maintenue par l&apos;équipe TokTok suite à l&apos;archivage du projet qTox original.</translation>
+        <translation>Cette version de qTox est maintenue par l&apos;équipe TokTok suite à l&apos;archivage du projet qTox original.</translation>
     </message>
 </context>
 <context>
@@ -218,7 +218,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     </message>
     <message>
         <source>Automatically accept conference invitations from this contact if set.</source>
-        <translation type="unfinished">Si activé, accepte automatiquement les invitations de ce contact à des discussions de groupe.</translation>
+        <translation>Si activé, accepte automatiquement les invitations de ce contact à des conférences..</translation>
     </message>
     <message>
         <source>Remove history (operation can not be undone!)</source>
@@ -270,7 +270,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     </message>
     <message>
         <source>Auto-accept conference invites</source>
-        <translation type="unfinished">Accepter automatiquement les invitations de groupe</translation>
+        <translation>Accepter automatiquement les invitations de groupe</translation>
     </message>
     <message>
         <source>You can save comments about this contact here.</source>
@@ -435,7 +435,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     </message>
     <message>
         <source>Add friend</source>
-        <translation type="unfinished">Ajouter un contact</translation>
+        <translation>Ajouter un contact</translation>
     </message>
 </context>
 <context>
@@ -491,12 +491,12 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     <message>
         <source>Invalid proxy address</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Adresse proxy non valide</translation>
+        <translation>Adresse proxy non valide</translation>
     </message>
     <message>
         <source>Please enter a valid IP address or hostname for the proxy setting.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Veuillez saisir une adresse IP valide ou un nom d&apos;hôte pour le paramètre de proxy.</translation>
+        <translation>Veuillez saisir une adresse IP valide ou un nom d&apos;hôte pour le paramètre de proxy.</translation>
     </message>
 </context>
 <context>
@@ -574,7 +574,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     <message>
         <source>Enable Debug Tools (developers only)</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Activer les outils de débogage (développeurs uniquement)</translation>
+        <translation>Activer les outils de débogage (développeurs uniquement)</translation>
     </message>
 </context>
 <context>
@@ -617,7 +617,7 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     </message>
     <message>
         <source>Error</source>
-        <translation type="unfinished">Erreur</translation>
+        <translation>Erreur</translation>
     </message>
     <message>
         <source>Failed to load profile automatically.</source>
@@ -626,18 +626,18 @@ ce qui peut entraîner des problèmes lors des appels vidéo.</translation>
     <message>
         <source>Checks whether this program is running the latest qTox version.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Vérifie si ce programme exécute la dernière version de qTox.</translation>
+        <translation>Vérifie si ce programme exécute la dernière version de qTox.</translation>
     </message>
     <message>
         <source>Starts in portable mode; loads profile from this directory.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Démarre en mode portable&#xa0;; charge le profil à partir de ce répertoire.</translation>
+        <translation>Démarre en mode portable&#x202f;; charge le profil à partir de ce répertoire.</translation>
     </message>
     <message>
         <source>path</source>
         <comment>directory in file system</comment>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Chemin</translation>
+        <translation>Chemin</translation>
     </message>
 </context>
 <context>
@@ -806,12 +806,12 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
         <source>Location not writable</source>
         <comment>Title of permissions popup</comment>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Emplacement non écrit</translation>
+        <translation>L&apos;emplacement n&apos;est pas accessible en écriture</translation>
     </message>
     <message>
         <source>You do not have permission to write to that location. Choose another, or cancel the save dialog.</source>
         <comment>text of permissions popup</comment>
-        <translation type="unfinished">Vous ne disposez pas des permissions nécessaires pour écrire à cet emplacement. Choisissez-en un autre ou annulez la boîte de dialogue de sauvegarde.</translation>
+        <translation>Vous ne disposez pas des permissions nécessaires pour écrire à cet emplacement. Choisissez-en un autre ou annulez la boîte de dialogue de sauvegarde.</translation>
     </message>
 </context>
 <context>
@@ -835,22 +835,22 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     <message>
         <source>copy peer ID</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">copier l&apos;ID du pair</translation>
+        <translation>copier l&apos;ID du pair</translation>
     </message>
 </context>
 <context>
     <name>ConferenceInviteForm</name>
     <message>
         <source>Conferences</source>
-        <translation type="unfinished">Groupes</translation>
+        <translation>Conférences</translation>
     </message>
     <message>
         <source>Create new conference</source>
-        <translation type="unfinished">Créer un nouveau groupe</translation>
+        <translation>Créer une nouvelle conférence</translation>
     </message>
     <message>
         <source>Conference invites</source>
-        <translation type="unfinished">Invitations de groupe</translation>
+        <translation>Invitations à conférences</translation>
     </message>
 </context>
 <context>
@@ -912,7 +912,7 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     </message>
     <message>
         <source>Conference %1</source>
-        <translation type="unfinished">Conversation de groupe %1</translation>
+        <translation>Conférence %1</translation>
     </message>
     <message>
         <source>Invalid Tox ID</source>
@@ -940,17 +940,17 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     <message>
         <source>Debug Log</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Journal de débogage</translation>
+        <translation>Journal de débogage</translation>
     </message>
     <message>
         <source>Auto-reload</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Rechargement automatique</translation>
+        <translation>Rechargement automatique</translation>
     </message>
     <message>
         <source>Auto-scroll</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Défilement automatique</translation>
+        <translation>Défilement automatique</translation>
     </message>
 </context>
 <context>
@@ -958,7 +958,7 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     <message>
         <source>Debug Log</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Journal de débogage</translation>
+        <translation>Journal de débogage</translation>
     </message>
 </context>
 <context>
@@ -1120,11 +1120,11 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     </message>
     <message>
         <source>To new conference</source>
-        <translation type="unfinished">Vers un nouveau groupe</translation>
+        <translation>À la nouvelle conférence</translation>
     </message>
     <message>
         <source>Invite to conference &apos;%1&apos;</source>
-        <translation type="unfinished">Inviter au groupe &apos;%1&apos;</translation>
+        <translation>Inviter à la conférence &apos;%1&apos;</translation>
     </message>
     <message>
         <source>Show details</source>
@@ -1153,7 +1153,7 @@ afin que vous puissiez enregistrer le fichier sur windows.</translation>
     <message>
         <source>%1 (no fonts)</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">%1 (pas de polices)</translation>
+        <translation>%1 (pas de polices)</translation>
     </message>
 </context>
 <context>
@@ -1273,22 +1273,22 @@ au lieu de fermer entièrement.</translation>
     </message>
     <message>
         <source>Add a chat message when a user joins or leaves a conference</source>
-        <translation type="unfinished">Afficher un message quand quelqu&apos;un rejoint ou quitte un groupe</translation>
+        <translation>Afficher un message quand quelqu&apos;un rejoint ou quitte une conférence</translation>
     </message>
     <message>
         <source>Click here if you find errors in a translation and would like to help fix it.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Cliquez ici si vous trouvez des erreurs dans une traduction et souhaitez aider à les corriger.</translation>
+        <translation>Cliquez ici si vous trouvez des erreurs dans une traduction et souhaitez aider à les corriger.</translation>
     </message>
     <message>
         <source>Help translate</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Aidez à traduire</translation>
+        <translation>Aidez à traduire</translation>
     </message>
     <message>
         <source> min</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished"> min</translation>
+        <translation> min</translation>
     </message>
 </context>
 <context>
@@ -1500,7 +1500,7 @@ Partagez-le avec vos amis pour commencer à chatter.</translation>
     </message>
     <message>
         <source>Set your status message that will be shown to others</source>
-        <translation type="unfinished">Renseigner votre message de statut qui sera affiché aux autres</translation>
+        <translation>Renseigner votre message de statut qui sera affiché aux autres</translation>
     </message>
 </context>
 <context>
@@ -1658,17 +1658,17 @@ Veuillez vous assurer d&apos;entrer deux fois le même mot de passe.</translatio
         <source>This optional password is used to encrypt local message data and your profile.
 If you lose this password, there is no way to recover it.
 Press Shift+F1 for more information.</source>
-        <translation type="unfinished">Ce mot de passe facultatif est utilisé pour crypter les données des messages locaux et votre profil.
+        <translation>Ce mot de passe facultatif est utilisé pour crypter les données des messages locaux et votre profil.
 Si vous perdez ce mot de passe, il n&apos;y a aucun moyen de le récupérer.
 Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     </message>
     <message>
         <source>The password you enter here is optional and encrypts message data and your Tox secret key. It does not encrypt files received. Your profile data is never sent to any servers. This is not a remote login, it&apos;s local to your computer only. qTox developers won&apos;t be able to recover your password if lost.</source>
-        <translation type="unfinished">Le mot de passe que vous entrez ici est facultatif et crypte les données du message et votre clé secrète Tox. Il ne crypte pas les fichiers reçus. Les données de votre profil ne sont jamais envoyées à aucun serveur. Il ne s&apos;agit pas d&apos;une connexion à distance, elle est locale uniquement sur votre ordinateur. Les développeurs qTox ne pourront pas récupérer votre mot de passe en cas de perte.</translation>
+        <translation>Le mot de passe que vous entrez ici est facultatif et crypte les données du message et votre clé secrète Tox. Il ne crypte pas les fichiers reçus. Les données de votre profil ne sont jamais envoyées à aucun serveur. Il ne s&apos;agit pas d&apos;une connexion à distance, elle est locale uniquement sur votre ordinateur. Les développeurs qTox ne pourront pas récupérer votre mot de passe en cas de perte.</translation>
     </message>
     <message>
         <source>Password input field, minimum 6 characters long</source>
-        <translation type="unfinished">Champ de saisie du mot de passe, d&apos;une longueur minimale de 6 caractères</translation>
+        <translation>Champ de saisie du mot de passe, d&apos;une longueur minimale de 6 caractères</translation>
     </message>
 </context>
 <context>
@@ -1683,7 +1683,7 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     </message>
     <message>
         <source>Create a conference</source>
-        <translation type="unfinished">Créer un groupe de discussion instantanée</translation>
+        <translation>Créer une conférence</translation>
     </message>
     <message>
         <source>View completed file transfers</source>
@@ -1743,11 +1743,11 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     </message>
     <message>
         <source>Conference</source>
-        <translation type="unfinished">Discussion de groupe</translation>
+        <translation>Conférence</translation>
     </message>
     <message>
         <source>Open conference management page</source>
-        <translation type="unfinished">Ouvrir la page de gestion du groupe de discussion</translation>
+        <translation>Ouvrir la page de gestion du groupe de discussion</translation>
     </message>
     <message>
         <source>File transfers history</source>
@@ -1768,20 +1768,20 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     <message>
         <source>Open internal debugging tools</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Ouvrir les outils de débogage internes</translation>
+        <translation>Ouvrir les outils de débogage internes</translation>
     </message>
     <message>
         <source>Debug</source>
-        <translation type="unfinished">Déboguer</translation>
+        <translation>Déboguer</translation>
     </message>
     <message>
         <source>Open Debugger</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Ouvrir le débogueur</translation>
+        <translation>Ouvrir le débogueur</translation>
     </message>
     <message>
         <source>Add friend</source>
-        <translation type="unfinished">Ajouter un contact</translation>
+        <translation>Ajouter un ami</translation>
     </message>
 </context>
 <context>
@@ -1885,7 +1885,7 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     </message>
     <message>
         <source>New conference message</source>
-        <translation type="unfinished">Nouveau message de groupe</translation>
+        <translation>Nouveau message de conférence</translation>
     </message>
     <message>
         <source>Incoming file transfer</source>
@@ -1898,11 +1898,11 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     </message>
     <message>
         <source>Conference invite received</source>
-        <translation type="unfinished">Invitation de groupe reçue</translation>
+        <translation>Invitation à conférence reçue</translation>
     </message>
     <message>
         <source>%1 invites you to join a conference.</source>
-        <translation type="unfinished">%1 vous invite à rejoindre un groupe.</translation>
+        <translation>%1 vous invite à rejoindre une conférence.</translation>
     </message>
     <message>
         <source>Friend request received</source>
@@ -1915,7 +1915,7 @@ Appuyez sur Maj+F1 pour plus d&apos;informations.</translation>
     <message>
         <source>Incoming call</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Appel entrant</translation>
+        <translation>Appel entrant</translation>
     </message>
 </context>
 <context>
@@ -1995,7 +1995,7 @@ Les changements de format de sauvegarde sont possibles, ce qui pourrait entraine
     </message>
     <message>
         <source>Filter out conference messages by conference members&apos; public keys. Put public keys here, one per line.</source>
-        <translation type="unfinished">Filtrer le message de groupe par clé publique du membre du groupe. Mettre la clé publique ici, une par ligne.</translation>
+        <translation>Filtrer les messages de conférences par les clés publiques des membres des conférences. Mettez les clés publiques ici, une par ligne.</translation>
     </message>
 </context>
 <context>
@@ -2281,7 +2281,7 @@ Cet identifiant comprend le code NoSpam (en bleu) et la somme de contrôle (en g
     <message>
         <source>Choose an auto-accept directory</source>
         <comment>popup title</comment>
-        <translation type="unfinished">Sélectionner un répertoire d&apos;acceptation automatique</translation>
+        <translation>Sélectionner un répertoire d&apos;acceptation automatique</translation>
     </message>
 </context>
 <context>
@@ -2405,11 +2405,11 @@ Cet identifiant comprend le code NoSpam (en bleu) et la somme de contrôle (en g
     </message>
     <message>
         <source>%1 has joined the conference</source>
-        <translation type="unfinished">%1 a rejoint le groupe</translation>
+        <translation>%1 a rejoint la conférence</translation>
     </message>
     <message>
         <source>%1 has left the conference</source>
-        <translation type="unfinished">%1 a quitté le groupe</translation>
+        <translation>%1 a quitté la conférence</translation>
     </message>
     <message>
         <source>%1 is now known as %2</source>
@@ -2506,11 +2506,11 @@ Cet identifiant comprend le code NoSpam (en bleu) et la somme de contrôle (en g
     </message>
     <message>
         <source>You have joined the conference</source>
-        <translation type="unfinished">Vous avez rejoint le groupe</translation>
+        <translation>Vous avez rejoint la conférence</translation>
     </message>
     <message>
         <source>You have left the conference</source>
-        <translation type="unfinished">Vous avez quitté le groupe</translation>
+        <translation>Vous avez quitté la conférence</translation>
     </message>
     <message>
         <source>Failed to load chat history</source>
@@ -2666,7 +2666,7 @@ Cet identifiant comprend le code NoSpam (en bleu) et la somme de contrôle (en g
     </message>
     <message>
         <source>Set profile password</source>
-        <translation type="unfinished">Choisir un mot de passe de profil</translation>
+        <translation>Choisir un mot de passe de profil</translation>
     </message>
 </context>
 <context>
@@ -2715,7 +2715,7 @@ Cet identifiant comprend le code NoSpam (en bleu) et la somme de contrôle (en g
     <message>
         <source>Add friend</source>
         <comment>Title of the window to add a friend through Tox URI</comment>
-        <translation type="unfinished">Ajouter un contact</translation>
+        <translation>Ajouter un ami</translation>
     </message>
 </context>
 <context>
@@ -2756,7 +2756,18 @@ Show formatting characters:
 Hide formatting characters:
     Apply formatting and don&apos;t show characters.
     E.g. &quot;**text**&quot; will show as &quot;text&quot;, bold.</source>
-        <translation type="unfinished">Le nouveau choix de style de texte peut ne pas être chargé avant un redémarrage de qTox.</translation>
+        <translation>Les nouvelles préférences de style de texte peuvent ne pas s&apos;afficher dans l&apos;historique des discussions avant le redémarrage de qTox.
+Elles s&apos;appliqueront immédiatement aux nouveaux messages.
+
+Texte brut&#xa0;:
+    N&apos;applique aucun formatage aux messages.
+    Par exemple, « **texte** » s&apos;affichera comme « **texte** », sans gras.
+Afficher les caractères de mise en forme&#xa0;:
+    Applique la mise en forme et affiche les caractères.
+    Par exemple, « **texte** » s&apos;affichera en gras « **texte** ».
+Masquer les caractères de mise en forme&#xa0;:
+    Applique la mise en forme et ne masque pas les caractères.
+    Par exemple, « **texte** » s&apos;affichera en gras « texte ».</translation>
     </message>
     <message>
         <source>Text styling:</source>
@@ -2797,12 +2808,12 @@ Hide formatting characters:
     </message>
     <message>
         <source>Place conferences at top of friend list</source>
-        <translation type="unfinished">Positionner les groupes de discussions en haut de la liste des contacts</translation>
+        <translation>Positionner les conférences en haut de la liste des contacts</translation>
     </message>
     <message>
         <source>Your contact list will be shown in compact mode (small avatars, tabular view).</source>
         <comment>toolTip for compact layout setting</comment>
-        <translation type="unfinished">Votre liste de contacts sera affichée en mode compact.</translation>
+        <translation>Votre liste de contacts s&apos;affichera en mode compact (petits avatars, affichage sous forme de tableau).</translation>
     </message>
     <message>
         <source>Compact contact list</source>
@@ -2859,7 +2870,7 @@ Hide formatting characters:
     <message>
         <source>Show a notification when you receive a new message, call, or friend request and the window is not selected.</source>
         <comment>tooltip for Notify setting</comment>
-        <translation type="unfinished">Afficher une notification lorsque vous recevez un nouveau message et que la fenêtre n&apos;est pas sélectionnée.</translation>
+        <translation>Afficher une notification lorsque vous recevez un nouveau message, appel entrant ou demande d&apos;amitié et que la fenêtre n&apos;est pas sélectionnée.</translation>
     </message>
     <message>
         <source>Notify</source>
@@ -2867,7 +2878,7 @@ Hide formatting characters:
     </message>
     <message>
         <source>Conferences only notify when mentioned</source>
-        <translation type="unfinished">Ne notifier des discussions de groupe que lorsque vous êtes mentionné</translation>
+        <translation>Ne notifier des conférences que lorsque vous êtes mentionné</translation>
     </message>
     <message>
         <source>Play sound</source>
@@ -2887,12 +2898,12 @@ Hide formatting characters:
     </message>
     <message>
         <source>Use colored nicknames in conferences</source>
-        <translation type="unfinished">Utiliser des pseudonymes colorés dans les chats de groupe</translation>
+        <translation>Utiliser des pseudonymes colorés dans les conférences</translation>
     </message>
     <message>
         <source>Only notify about new messages in conferences when your nickname is mentioned.</source>
         <comment>toolTip for Conferences only notify when mentioned</comment>
-        <translation type="unfinished">Notifier des nouveaux messages dans les discussions de groupe uniquement lorsque vous êtes mentionné.</translation>
+        <translation>Notifier des nouveaux messages dans les conférences uniquement lorsque vous êtes mentionné.</translation>
     </message>
     <message>
         <source>If checked, conferences will be placed at the top of the friends list, otherwise, they&apos;ll be placed below online friends.</source>
@@ -2912,112 +2923,104 @@ Hide formatting characters:
     <message>
         <source>If disabled, mute notification sounds when status is Busy (but still show a notification)</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Si désactivé, la notification muette retentit lorsque l&apos;état est Occupé (mais affiche toujours une notification)</translation>
+        <translation>Si désactivé, la notification muette retentit lorsque l&apos;état est Occupé (mais affiche toujours une notification)</translation>
     </message>
     <message>
         <source>Use desktop notifications, e.g. in a notification center or at the system tray. Without this, the notification will only be visible as a flashing tray icon.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Utilisez les notifications du bureau, par ex. dans un centre de notification ou dans la barre d&apos;état système. Sans cela, la notification ne sera visible que sous la forme d&apos;une icône clignotante dans la barre d&apos;état.</translation>
+        <translation>Utilise les notifications du bureau, par ex. dans un centre de notification ou dans la barre d&apos;état système. Sans cela, la notification ne sera visible que sous la forme d&apos;une icône clignotante dans la barre d&apos;état.</translation>
     </message>
     <message>
         <source>Only show &quot;new message&quot; without showing potentially secret information in desktop notifications.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Afficher uniquement «&#xa0;nouveau message&#xa0;» sans afficher d&apos;informations potentiellement secrètes dans les notifications du bureau.</translation>
+        <translation>Afficher uniquement «&#xa0;nouveau message&#xa0;» sans afficher d&apos;informations potentiellement secrètes dans les notifications du bureau.</translation>
     </message>
     <message>
         <source>Split friend list and chat window into separately moveable windows.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Divisez la liste d&apos;amis et la fenêtre de discussion en fenêtres mobiles séparément.</translation>
+        <translation>Divisez la liste d&apos;amis et la fenêtre de discussion en fenêtres mobiles séparément.</translation>
     </message>
     <message>
         <source>Display textual emojis as colorful pictures instead of text or black/white font-rendered emojis.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Affichez les émojis textuels sous forme d’images colorées au lieu de texte ou d’émojis rendus en police noir/blanc.</translation>
+        <translation>Affiche les émojis textuels sous forme d’images colorées au lieu de texte ou d’émojis rendus en police noir/blanc.</translation>
     </message>
     <message>
         <source>Select which set of pictures to use when rendering emojis.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Sélectionnez l&apos;ensemble d&apos;images à utiliser lors du rendu des emojis.</translation>
+        <translation>Sélectionne l&apos;ensemble d&apos;images à utiliser lors du rendu des emojis.</translation>
     </message>
     <message>
         <source>Size in pixels of an emoji picture. Select something similar to your base font size.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Taille en pixels d&apos;une image emoji. Sélectionnez quelque chose de similaire à votre taille de police de base.</translation>
+        <translation>Taille en pixels d&apos;une image emoji. Sélectionnez quelque chose de similaire à votre taille de police de base.</translation>
     </message>
     <message>
         <source>Base style to use for the UI. Fusion is recommended as it works best with qTox theming.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Style de base à utiliser pour l’interface utilisateur. La fusion est recommandée car elle fonctionne mieux avec la thématique qTox.</translation>
+        <translation>Style de base à utiliser pour l’interface utilisateur. Fusion est recommandé car il fonctionne mieux avec la thématique qTox.</translation>
     </message>
     <message>
         <source>UI color theme. Use this to select dark mode.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Thème de couleur de l&apos;interface utilisateur. Utilisez-le pour sélectionner le mode sombre.</translation>
+        <translation>Thème de couleur de l&apos;interface utilisateur. Utilisez-le pour sélectionner le mode sombre.</translation>
     </message>
     <message>
         <source>If disabled, use basic system tray notifications. Otherwise, try to use the notification backend of your desktop environment. Disable this if you observe issues with desktop notifications.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">S&apos;il est désactivé, utilisez les notifications de base de la barre d&apos;état système. Sinon, essayez d&apos;utiliser le backend de notification de votre environnement de bureau. Désactivez cette option si vous observez des problèmes avec les notifications du bureau.</translation>
+        <translation>S&apos;il est désactivé, utilisez les notifications de base de la barre d&apos;état système. Sinon, essayez d&apos;utiliser le backend de notification de votre environnement de bureau. Désactivez cette option si vous observez des problèmes avec les notifications du bureau.</translation>
     </message>
     <message>
         <source>Use system-specific notification backend if available</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Utiliser le backend de notification spécifique au système si disponible</translation>
+        <translation>Utiliser le backend de notification spécifique au système si disponible</translation>
     </message>
     <message>
         <source>Show previews for sent and received images in chats. Hover over the inline preview to display a larger preview.</source>
         <comment>tooltip for Image preview setting</comment>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Afficher des aperçus des images envoyées et reçues dans les discussions. Passez la souris sur l&apos;aperçu en ligne pour afficher un aperçu plus grand.</translation>
+        <translation>Afficher des aperçus des images envoyées et reçues dans les discussions. Passez la souris sur l&apos;aperçu en ligne pour afficher un aperçu plus grand.</translation>
     </message>
     <message>
         <source>Image preview</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Aperçu de l&apos;image</translation>
+        <translation>Aperçu de l&apos;image</translation>
     </message>
     <message>
         <source>Maximum number of messages (per conversation) loaded from chat history.
 Decrease this to improve performance. A too low number here may cause the
 scroll bar to disappear.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Nombre maximum de messages (par conversation) chargés à partir de
-l&apos;historique des discussions. Diminuez-le pour améliorer les
-performances. Un nombre trop faible ici peut entraîner la disparition de
-la barre de défilement.</translation>
+        <translation>Nombre maximum de messages (par conversation) chargés à partir de l&apos;historique des discussions.
+Diminuez-le pour améliorer les performances. Un nombre trop faible ici peut entraîner
+ la disparition de la barre de défilement.</translation>
     </message>
     <message>
         <source>Maximum chat log view size</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Taille maximale
-d&apos;affichage du journal de
-discussion</translation>
+        <translation>Taille maximale d&apos;affichage du journal de discussion</translation>
     </message>
     <message>
         <source>Number of messages to load from the chat history when scrolling. A too low
 number here may cause the scroll bar to disappear.</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Nombre de messages à charger à partir de l&apos;historique des discussions lors
-du défilement. Un nombre trop faible ici peut entraîner la disparition de
-la barre de défilement.</translation>
+        <translation>Nombre de messages à charger à partir de l&apos;historique des discussions lors du défilement.
+Un nombre trop faible ici peut entraîner la disparition de la barre de défilement.</translation>
     </message>
     <message>
         <source>Chat log chunk size</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Taille du segment
-du journal de
-discussion</translation>
+        <translation>Taille du segment du journal de discussion</translation>
     </message>
     <message>
         <source>Chat log:</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Journal
-de discus
-sion&#xa0;:</translation>
+        <translation>Journal de discussion&#xa0;:</translation>
     </message>
     <message>
         <source>Hide suffix after NULL symbol</source>
         <translatorcomment>Automated translation.</translatorcomment>
-        <translation type="unfinished">Masquer le suffixe après le symbole nul</translation>
+        <translation>Masquer le suffixe après le symbole NUL</translation>
     </message>
 </context>
 <context>
@@ -3091,7 +3094,7 @@ sion&#xa0;:</translation>
     </message>
     <message>
         <source>Conferences</source>
-        <translation type="unfinished">Groupes</translation>
+        <translation>Conférences</translation>
     </message>
     <message>
         <source>Search Contacts</source>
@@ -3104,11 +3107,11 @@ sion&#xa0;:</translation>
     </message>
     <message>
         <source>Conference #%1</source>
-        <translation type="unfinished">Groupe de discussion #%1</translation>
+        <translation>conférence #%1</translation>
     </message>
     <message>
         <source>Create new conference...</source>
-        <translation type="unfinished">Créer un nouveau groupe...</translation>
+        <translation>Créer une nouvelle conférence...</translation>
     </message>
     <message>
         <source>Show</source>
@@ -3162,9 +3165,9 @@ sion&#xa0;:</translation>
     </message>
     <message numerus="yes">
         <source>%n new conference invite(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n nouvelle invitation à un groupe</numerusform>
-            <numerusform>%n nouvelles invitations à un groupe</numerusform>
+        <translation>
+            <numerusform>%n nouvelle invitation à une conférence</numerusform>
+            <numerusform>%n nouvelles invitations à des conférences</numerusform>
         </translation>
     </message>
     <message>
@@ -3199,7 +3202,7 @@ sion&#xa0;:</translation>
     <message>
         <source>Debug</source>
         <comment>title of the window</comment>
-        <translation type="unfinished">Déboguer</translation>
+        <translation>Déboguer</translation>
     </message>
 </context>
 </TS>
